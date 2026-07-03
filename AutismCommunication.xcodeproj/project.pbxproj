@@ -1,0 +1,359 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3513426841494AE1FACB001A /* CommunicationSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = A453A0686BD10B70AD7D872E /* CommunicationSettings.swift */; };
+		441002A7F7908A3F45382E2A /* CalmBubblesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 341823757D8F910090EE0583 /* CalmBubblesView.swift */; };
+		55441F342847BE6BA95DA630 /* SpeechService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAA354DE2CC526618061AC90 /* SpeechService.swift */; };
+		790118A641A53F47784238A2 /* CaregiverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB6EF9E04F406A6459B0372F /* CaregiverView.swift */; };
+		8BADC2E164DD01584BBCFBFF /* AutismCommunicationApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2110203D775C79D4E58D18E3 /* AutismCommunicationApp.swift */; };
+		97918E711B6BFE659DD8CFCC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 86DB9305BCBB4E09C0394BCF /* Assets.xcassets */; };
+		A0EAFE856D183EEC8D80FFC8 /* CommunicationModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9395B36B96B16A508B5EA9B3 /* CommunicationModels.swift */; };
+		A6C0655BB880CA24B6102BEA /* AppView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66A46AB3CF44C59E95A36A01 /* AppView.swift */; };
+		B81FDB2404C17D4153E2EC72 /* MatchAndSayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AFD464085B8B2D42104233D /* MatchAndSayView.swift */; };
+		E5272452C3C41EA54989A98B /* CommunicationBoardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 257C98AFF9BFCA79FFB41864 /* CommunicationBoardView.swift */; };
+		FB61339DC115C0E6A5ADD601 /* PopSoundPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 305B7443D8EACBD62AC6B5ED /* PopSoundPlayer.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2110203D775C79D4E58D18E3 /* AutismCommunicationApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AutismCommunicationApp.swift; sourceTree = "<group>"; };
+		257C98AFF9BFCA79FFB41864 /* CommunicationBoardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommunicationBoardView.swift; sourceTree = "<group>"; };
+		305B7443D8EACBD62AC6B5ED /* PopSoundPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PopSoundPlayer.swift; sourceTree = "<group>"; };
+		341823757D8F910090EE0583 /* CalmBubblesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalmBubblesView.swift; sourceTree = "<group>"; };
+		66A46AB3CF44C59E95A36A01 /* AppView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppView.swift; sourceTree = "<group>"; };
+		86DB9305BCBB4E09C0394BCF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8AFD464085B8B2D42104233D /* MatchAndSayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchAndSayView.swift; sourceTree = "<group>"; };
+		9395B36B96B16A508B5EA9B3 /* CommunicationModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommunicationModels.swift; sourceTree = "<group>"; };
+		A453A0686BD10B70AD7D872E /* CommunicationSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommunicationSettings.swift; sourceTree = "<group>"; };
+		AC1076594D2897F8A90EFB81 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		DAA354DE2CC526618061AC90 /* SpeechService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechService.swift; sourceTree = "<group>"; };
+		EB6EF9E04F406A6459B0372F /* CaregiverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaregiverView.swift; sourceTree = "<group>"; };
+		F4C66F51D72B27E52EF7A4ED /* AutismCommunication.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AutismCommunication.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		50240F59EC5E0C08591CD9B9 /* Games */ = {
+			isa = PBXGroup;
+			children = (
+				341823757D8F910090EE0583 /* CalmBubblesView.swift */,
+				8AFD464085B8B2D42104233D /* MatchAndSayView.swift */,
+			);
+			path = Games;
+			sourceTree = "<group>";
+		};
+		61FC1099E499A9F4B3DC9ABB /* AutismCommunication */ = {
+			isa = PBXGroup;
+			children = (
+				66A46AB3CF44C59E95A36A01 /* AppView.swift */,
+				86DB9305BCBB4E09C0394BCF /* Assets.xcassets */,
+				2110203D775C79D4E58D18E3 /* AutismCommunicationApp.swift */,
+				AC1076594D2897F8A90EFB81 /* Info.plist */,
+				EE50600B9B478414A8251E56 /* Features */,
+				E139632F9ABA7BD9518ACC13 /* Support */,
+			);
+			path = AutismCommunication;
+			sourceTree = "<group>";
+		};
+		8D69969493810BDDF5737FF2 = {
+			isa = PBXGroup;
+			children = (
+				61FC1099E499A9F4B3DC9ABB /* AutismCommunication */,
+				A07EC96C7A328763604A7D28 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A07EC96C7A328763604A7D28 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F4C66F51D72B27E52EF7A4ED /* AutismCommunication.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E139632F9ABA7BD9518ACC13 /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				A453A0686BD10B70AD7D872E /* CommunicationSettings.swift */,
+				305B7443D8EACBD62AC6B5ED /* PopSoundPlayer.swift */,
+				DAA354DE2CC526618061AC90 /* SpeechService.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		EE50600B9B478414A8251E56 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				EB6EF9E04F406A6459B0372F /* CaregiverView.swift */,
+				257C98AFF9BFCA79FFB41864 /* CommunicationBoardView.swift */,
+				9395B36B96B16A508B5EA9B3 /* CommunicationModels.swift */,
+				50240F59EC5E0C08591CD9B9 /* Games */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		71F9B39613F87B18609A95B2 /* AutismCommunication */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EC0E471EAD51B714F291F27C /* Build configuration list for PBXNativeTarget "AutismCommunication" */;
+			buildPhases = (
+				70BB46658F899B4767565620 /* Sources */,
+				C97EB72B19E16DA4ED5B961D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AutismCommunication;
+			packageProductDependencies = (
+			);
+			productName = AutismCommunication;
+			productReference = F4C66F51D72B27E52EF7A4ED /* AutismCommunication.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D570DA2073B0D590C0262F6B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = 346F1391942446D06BE31BB0 /* Build configuration list for PBXProject "AutismCommunication" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 8D69969493810BDDF5737FF2;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A07EC96C7A328763604A7D28 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				71F9B39613F87B18609A95B2 /* AutismCommunication */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C97EB72B19E16DA4ED5B961D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				97918E711B6BFE659DD8CFCC /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		70BB46658F899B4767565620 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A6C0655BB880CA24B6102BEA /* AppView.swift in Sources */,
+				8BADC2E164DD01584BBCFBFF /* AutismCommunicationApp.swift in Sources */,
+				441002A7F7908A3F45382E2A /* CalmBubblesView.swift in Sources */,
+				790118A641A53F47784238A2 /* CaregiverView.swift in Sources */,
+				E5272452C3C41EA54989A98B /* CommunicationBoardView.swift in Sources */,
+				A0EAFE856D183EEC8D80FFC8 /* CommunicationModels.swift in Sources */,
+				3513426841494AE1FACB001A /* CommunicationSettings.swift in Sources */,
+				B81FDB2404C17D4153E2EC72 /* MatchAndSayView.swift in Sources */,
+				FB61339DC115C0E6A5ADD601 /* PopSoundPlayer.swift in Sources */,
+				55441F342847BE6BA95DA630 /* SpeechService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		24BC8BA95B35D4466B8316FE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = XA5BVJ88VD;
+				INFOPLIST_FILE = AutismCommunication/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.majdinagi.AutismCommunication;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3DEFC88FB3415B18B7FD30AA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		4DACD926F07E1B880253A6D3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		9C5C3AC167D98437DF9EB2F1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = XA5BVJ88VD;
+				INFOPLIST_FILE = AutismCommunication/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.majdinagi.AutismCommunication;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		346F1391942446D06BE31BB0 /* Build configuration list for PBXProject "AutismCommunication" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3DEFC88FB3415B18B7FD30AA /* Debug */,
+				4DACD926F07E1B880253A6D3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EC0E471EAD51B714F291F27C /* Build configuration list for PBXNativeTarget "AutismCommunication" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				24BC8BA95B35D4466B8316FE /* Debug */,
+				9C5C3AC167D98437DF9EB2F1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D570DA2073B0D590C0262F6B /* Project object */;
+}
